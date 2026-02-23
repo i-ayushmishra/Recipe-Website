@@ -11,7 +11,7 @@ This is a simple Recipe Website created using **HTML** and **CSS**.
 ## 📸 Preview  
 <img width="1895" height="1037" alt="Screenshot 2025-09-18 102211" src="https://github.com/user-attachments/assets/52569ace-bba6-4ecc-a627-01ed37f72a83" /> 
 
-## 🛠️ Technologies Used  
+## 🛠️ Technologies Used 
 - **HTML5**  
 - **CSS3**  
 
